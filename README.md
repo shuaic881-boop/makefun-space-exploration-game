@@ -1,5 +1,9 @@
 # Starlight Surveyor
 
+[![make.fun](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/shuaic881-boop/makefun-space-exploration-game/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/shuaic881-boop/makefun-space-exploration-game/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+
 A complete, original space exploration game for the make.fun best space
 exploration game bounty. Pilot the survey ship **Kestrel** across a star
 map, scan six distinct worlds, and land the rover to collect samples —
@@ -31,3 +35,5 @@ damage the hull; three hits end the mission. Survey all six worlds to win.
 
 Play locally with `node serve.ts`, then open http://localhost:8080.
 Hand in with `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts`.
+
+参赛：[make.fun · Make the best space exploration game](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
